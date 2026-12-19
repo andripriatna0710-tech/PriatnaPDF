@@ -4,12 +4,19 @@ Aplikasi PDF gratis Bahasa Indonesia untuk Windows dan Android.
 Scan dokumen dari printer atau kamera, convert, gabung, pisah, dan kompres PDF.
 Semua proses offline di perangkat — file tidak di-upload ke server mana pun.
 
-## Unduh (versi 0.4.0)
+## Unduh (versi 0.4.6)
 
-- **Windows**: `PriatnaPDF_0.4.0_x64-setup.exe` (3,6 MB) — lihat halaman Releases
-- **Android**: `PriatnaPDF_0.4.0_release.apk` (3,0 MB) — lihat halaman Releases
+- **Windows**: `PriatnaPDF_0.4.6_x64-setup.exe` (3,7 MB) — lihat halaman Releases
+- **Android**: `PriatnaPDF_0.4.6_release.apk` (3,1 MB) — lihat halaman Releases
 
 Halaman unduh: https://github.com/andripriatna0710-tech/PriatnaPDF/releases/latest
+
+## Yang baru di 0.4.6
+
+- Menu Unduh: hasil proses tercatat rapi, ada tombol Buka file, Buka folder, dan Simpan ke tempat lain
+- Bebas pilih folder dan nama file saat menyimpan, untuk semua fitur
+- Gabung PDF lebih ringan, layar tidak membeku, progres kelihatan per file dan per halaman
+- Notifikasi pembaruan di dalam aplikasi mulai versi ini
 
 ## Fitur
 
